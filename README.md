@@ -35,6 +35,11 @@ Here is a small snippet of what a Blueprint exported by BPReader looks like:
 
 ## Graphs
 ### EventGraph
+#### **Branch** [8051C136] (Branch)
+  - in Exec execute
+  - in bool Condition
+  - out Exec then → AD48F880.execute
+  - out Exec else → C81C8020.execute
 `````
 
 ## Installation
@@ -111,7 +116,7 @@ Markdown always contains the full graph with pins and links.
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](https://github.com/EricLionC/BPReader/edit/main/LICENSE) file for details.
-#### **Branch** [8051C136] (Branch)
+
   - in Exec execute
   - in bool Condition
   - out Exec then → AD48F880.execute
