@@ -1,0 +1,20 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "BPReader",
+	"Description": "Exports Blueprint graphs (nodes, pins, literals, connections, Exec Flow and Pure Data Flow) and Material graphs (settings, parameters, expression network) to Markdown and JSON reports designed for LLM analysis. Editor-only, adds context-menu actions to the Content Browser.",
+	"Category": "Editor",
+	"CreatedBy": "EricLionC",
+	"CreatedByURL": "https://github.com/EricLionC/BPReader",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "BPReaderEditor",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		}
+	]
+}
