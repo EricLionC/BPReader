@@ -117,7 +117,3 @@ Markdown always contains the full graph with pins and links.
 ## License
 This project is licensed under the MIT License - see the [LICENSE](https://github.com/EricLionC/BPReader/edit/main/LICENSE) file for details.
 
-  - in Exec execute
-  - in bool Condition
-  - out Exec then → AD48F880.execute
-  - out Exec else → C81C8020.execute
